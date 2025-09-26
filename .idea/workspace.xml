@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f36629ec-b9d2-4337-8d6f-7b5a9ce3154f" name="Changes" comment="init commit">
-      <change afterPath="$PROJECT_DIR$/src/implementation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/10/Stack/copy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/stack/copy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/10/Stack/input.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/stack/input.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/10/Stack/st.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/stack/st.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/implementation.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -130,7 +133,7 @@
       <workItem from="1756455586650" duration="39000" />
       <workItem from="1756658361609" duration="1812000" />
       <workItem from="1758874783895" duration="3028000" />
-      <workItem from="1758910462060" duration="439000" />
+      <workItem from="1758910462060" duration="961000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -300,7 +303,15 @@
       <option name="project" value="LOCAL" />
       <updated>1758910656493</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="init commit">
+      <option name="closed" value="true" />
+      <created>1758910909720</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1758910909720</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
