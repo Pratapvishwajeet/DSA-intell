@@ -5,11 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f36629ec-b9d2-4337-8d6f-7b5a9ce3154f" name="Changes" comment="init commit">
-      <change afterPath="$PROJECT_DIR$/src/8/string/pta.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Linkedlist.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Stack/copy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Stack/input.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Stack/st.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/7/BINARYSEARCH LEETCODE/leetcode74.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/7/BINARYSEARCH LEETCODE/leetcode74.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,8 +54,13 @@
     "Application.Mergesort.executor": "Run",
     "Application.Selectionsort.executor": "Run",
     "Application.binarysearch.executor": "Run",
+    "Application.copy.executor": "Run",
+    "Application.input.executor": "Run",
+    "Application.leetcode74.executor": "Run",
     "Application.linkedlist.executor": "Run",
     "Application.pta.executor": "Run",
+    "Application.scanner.executor": "Run",
+    "Application.st.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
@@ -122,7 +126,8 @@
       <workItem from="1756297919039" duration="1755000" />
       <workItem from="1756442953633" duration="603000" />
       <workItem from="1756455586650" duration="39000" />
-      <workItem from="1756658361609" duration="1017000" />
+      <workItem from="1756658361609" duration="1812000" />
+      <workItem from="1758874783895" duration="3010000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -252,7 +257,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756276606011</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="init commit">
+      <option name="closed" value="true" />
+      <created>1756659585118</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1756659585118</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
